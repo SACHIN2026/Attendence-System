@@ -1,0 +1,36 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+env/
+.venv/
+Pipfile.lock
+
+# Databases (Don't push your actual student data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Exported Attendance Reports
+*.csv
+reports/
+
+# Downloaded ML Models / Weights (if stored locally)
+*.h5
+*.pt
+*.onnx
+models/weights/
+
+# IDE and OS specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
